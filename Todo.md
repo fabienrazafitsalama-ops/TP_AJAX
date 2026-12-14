@@ -48,7 +48,7 @@
 | [x] | Dépôt Git créé et partagé avec l'enseignant | | Faire | |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | Faire | |
 | [X] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | Faire | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
+| [x] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 

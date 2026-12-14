@@ -17,7 +17,7 @@
  *         Application Environment            *
  **********************************************/
 // Set your timezone (e.g., 'America/New_York', 'UTC')
-date_default_timezone_set('UTC');
+date_default_timezone_set('Indian/Antananarivo');
 
 // Error reporting level (E_ALL recommended for development)
 error_reporting(E_ALL);
@@ -66,14 +66,10 @@ return [
 	 *         Database Settings          *
 	 **************************************/
 	'database' => [
-		// MySQL Example:
-		// 'host'     => 'localhost',      // Database host (e.g., 'localhost', 'db.example.com')
-		// 'dbname'   => 'your_db_name',   // Database name (e.g., 'flightphp')
-		// 'user'     => 'your_username',  // Database user (e.g., 'root')
-		// 'password' => 'your_password',  // Database password (never commit real passwords)
-
-		// SQLite Example:
-		// 'file_path' => __DIR__ . $ds . '..' . $ds . 'database.sqlite', // Path to SQLite file
+		'host'     => 'localhost',   // MariaDB/MySQL de XAMPP
+		'dbname'   => 'livraison',
+		'user'     => 'root',
+		'password' => '',            // mettre le mot de passe root si vous en avez défini un
 	],
 
 	// Google OAuth Credentials
