@@ -65,12 +65,12 @@ return [
 	/**************************************
 	 *         Database Settings          *
 	 **************************************/
-	'database' => [
-		'host'     => 'localhost',   // MariaDB/MySQL de XAMPP
-		'dbname'   => 'livraison',
-		'user'     => 'root',
-		'password' => '',            // mettre le mot de passe root si vous en avez défini un
-	],
+'database' => [
+    'host'     => '127.0.0.1',   // au lieu de 'localhost'
+    'dbname'   => 'livraison',
+    'user'     => 'root',
+    'password' => '',         // inchangé
+],
 
 	// Google OAuth Credentials
 	// 'google_oauth' => [

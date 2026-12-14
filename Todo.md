@@ -49,8 +49,8 @@
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | Faire | |
 | [X] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | Faire | |
 | [x] | Connexion à la base configurée et testée | | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| [x] | Répartition des tâches entre les deux membres du binôme | | À faire | |
+| [x] | Lecture complète du sujet et liste des questions au besoin | | faire | |
 
 ## 1. Conception de la base de données
 
