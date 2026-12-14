@@ -29,8 +29,8 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
+| 0. Préparation | 6/ 6 |
+| 1. Conception de la base | 5 / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
@@ -56,14 +56,14 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Fabien, Mickael | Fait | RG1 à RG20 dans docs/regles_gestion.md |
 | [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
 | [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Fabien | Fait | Tables moto, livreur, depot, zone dans create_tables.sql |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Fabien | Fait | Table trajet, UNIQUE (id_depot, id_zone) |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | Fabien | Fait | Dépôt et zone via id_trajet |
+| [x] | Table des pannes de moto (date de début, date de fin) | Fabien | Fait | CHECK date_fin >= date_debut |
+| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) |  | En cours | Pourcentages historisés ; versement minimum encore dans moto, à historiser |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
@@ -71,12 +71,12 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [x] | Script `insert_data.sql` créé | Fabien | Fait | À la racine du dépôt |
+| [x] | Au moins 4 motos et 4 livreurs | Fabien | Fait | 4 motos, 4 livreurs |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Fabien | Fait | 2 dépôts, 4 zones, 8 trajets |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Fabien | Fait | Novembre et décembre 2026, 35 tournées |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Fabien | Fait | Livreur 1 : motos 1, 2 et 4 |
+| [x] | Pannes insérées, dont une qui chevauche deux mois | Fabien | Fait | Moto 3 : 28/11 au 03/12 |
 
 ## 3. Saisie des tournées
 
