@@ -46,20 +46,20 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [x] | Dépôt Git créé et partagé avec l'enseignant |fabienrazafitsalama-ops | Faire | |
-| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | Faire | |
-| [X] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | Faire | |
-| [x] | Connexion à la base configurée et testée | | À faire | |
-| [x] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [x] | Lecture complète du sujet et liste des questions au besoin | | faire | |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | fabienrazafitsalama-ops | Faire | |
+| [X] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |fabienrazafitsalama-ops | Faire | |
+| [x] | Connexion à la base configurée et testée |mikaeloooo| faire | |
+| [x] | Répartition des tâches entre les deux membres du binôme |fabienrazafitsalama-ops|  faire | |
+| [x] | Lecture complète du sujet et liste des questions au besoin |fabienrazafitsalama-ops| faire | |
 
 ## 1. Conception de la base de données
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Fabien, Mickael | Fait | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | fabienrazafitsalama-ops | Fait ||
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | mikaeloooo | Fait | |
+| [ ] | Modèle conceptuel de données (MCD) dessiné |mikaeloooo| À faire | |
+| [ ] | Modèle logique de données (MLD) rédigé |mikaeloooo| À faire | |
+| [x] | Tables de référence : motos, livrFabien, Mickaeleurs, dépôts, zones de livraison | fabienrazafitsalama-ops | Fait ||
 | [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | fabienrazafitsalama-ops | Fait | |
 | [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | fabienrazafitsalama-ops | Fait | |
 | [x] | Table des pannes de moto (date de début, date de fin) | fabienrazafitsalama-ops | Fait | |
