@@ -45,7 +45,7 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Dépôt Git créé et partagé avec l'enseignant | | Faire | |
+| [x] | Dépôt Git créé et partagé avec l'enseignant |fabienrazafitsalama-ops | Faire | |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | Faire | |
 | [X] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | Faire | |
 | [x] | Connexion à la base configurée et testée | | À faire | |
@@ -56,14 +56,14 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Fabien, Mickael | Fait | RG1 à RG20 dans docs/regles_gestion.md |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Fabien, Mickael | Fait | |
 | [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
 | [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Fabien | Fait | Tables moto, livreur, depot, zone dans create_tables.sql |
-| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Fabien | Fait | Table trajet, UNIQUE (id_depot, id_zone) |
-| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | Fabien | Fait | Dépôt et zone via id_trajet |
-| [x] | Table des pannes de moto (date de début, date de fin) | Fabien | Fait | CHECK date_fin >= date_debut |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) |  | En cours | Pourcentages historisés ; versement minimum encore dans moto, à historiser |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | fabienrazafitsalama-ops | Fait ||
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | fabienrazafitsalama-ops | Fait | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | fabienrazafitsalama-ops | Fait | |
+| [x] | Table des pannes de moto (date de début, date de fin) | fabienrazafitsalama-ops | Fait | |
+| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) |  | En cours ||
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
@@ -71,22 +71,21 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Script `insert_data.sql` créé | Fabien | Fait | À la racine du dépôt |
-| [x] | Au moins 4 motos et 4 livreurs | Fabien | Fait | 4 motos, 4 livreurs |
-| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Fabien | Fait | 2 dépôts, 4 zones, 8 trajets |
-| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Fabien | Fait | Novembre et décembre 2026, 35 tournées |
-| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Fabien | Fait | Livreur 1 : motos 1, 2 et 4 |
-| [x] | Pannes insérées, dont une qui chevauche deux mois | Fabien | Fait | Moto 3 : 28/11 au 03/12 |
+| [x] | Formulaire de saisie : date et heure de début | fabienrazafitsalama-ops | Fait | |
+| [x] | Formulaire de saisie : date et heure de fin | fabienrazafitsalama-ops | Fait | |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | fabienrazafitsalama-ops | Fait | |
+| [x] | Formulaire de saisie : montant du carburant | fabienrazafitsalama-ops | Fait | |
+| [x] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | fabienrazafitsalama-ops | Fait | |
 
 ## 3. Saisie des tournées
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
+| [x] | Formulaire de saisie : date et heure de début | fabienrazafitsalama-ops | Fait | |
+| [x] | Formulaire de saisie : date et heure de fin | fabienrazafitsalama-ops | Fait | |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | fabienrazafitsalama-ops | Fait | |
+| [x] | Formulaire de saisie : montant du carburant | fabienrazafitsalama-ops | Fait | |
+| [x] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | fabienrazafitsalama-ops | Fait | |
 
 ## 4. Requêtes : bénéfices et rentabilité
 

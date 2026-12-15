@@ -1,7 +1,7 @@
 <?php
 
 use app\controllers\AccueilController;
-use app\controllers\ApiExampleController;
+use app\controllers\TourneeController;
 use app\middlewares\SecurityHeadersMiddleware;
 use flight\Engine;
 use flight\net\Router;
@@ -14,16 +14,11 @@ use flight\net\Router;
 // This wraps all routes in the group with the SecurityHeadersMiddleware
 $router->group('', function(Router $router) use ($app) {
 
+	// Page d'accueil
 	$router->get('/', [ AccueilController::class, 'index' ]);
 
-	$router->get('/hello-world/@name', function($name) {
-		echo '<h1>Hello world! Oh hey '.$name.'!</h1>';
-	});
+	// Saisie des tournées
+	$router->get('/tournees/nouvelle', [ TourneeController::class, 'formulaire' ]);
+	$router->post('/tournees', [ TourneeController::class, 'enregistrer' ]);
 
-	$router->group('/api', function() use ($router) {
-		$router->get('/users', [ ApiExampleController::class, 'getUsers' ]);
-		$router->get('/users/@id:[0-9]', [ ApiExampleController::class, 'getUser' ]);
-		$router->post('/users/@id:[0-9]', [ ApiExampleController::class, 'updateUser' ]);
-	});
-	
 }, [ SecurityHeadersMiddleware::class ]);
